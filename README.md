@@ -1,5 +1,8 @@
 # Política de privacidad de Fala Português
 
-Página publicada con GitHub Pages: https://jrolack-ui.github.io/fala-portugues-privacidad/
+Páginas publicadas con GitHub Pages:
 
-La fuente se mantiene en el repositorio de la app (`privacidad/index.html`).
+- Fala Português: https://jrolack-ui.github.io/fala-portugues-privacidad/
+- Habla Español: https://jrolack-ui.github.io/fala-portugues-privacidad/habla-espanol/
+
+La app vive ahora en el repositorio vamos-idiomas. Esta página se actualiza aquí, antes de publicar en las tiendas la versión que trae el cambio.
